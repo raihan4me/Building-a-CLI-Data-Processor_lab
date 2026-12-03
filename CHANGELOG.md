@@ -8,3 +8,7 @@ and logs success via `logging.info`.
 Added `parse_arguments()` using `argparse`:
 - `--url` (default: https://jsonplaceholder.typicode.com/posts)
 - `--out` (required)
+
+## Task 5 — Logging Progress
+`logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')`
+confirmed at the top of the file (verified with `grep -n basicConfig data_processor.py`).
