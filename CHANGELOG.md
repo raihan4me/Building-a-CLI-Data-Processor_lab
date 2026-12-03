@@ -12,3 +12,8 @@ Added `parse_arguments()` using `argparse`:
 ## Task 5 — Logging Progress
 `logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')`
 confirmed at the top of the file (verified with `grep -n basicConfig data_processor.py`).
+
+## Task 7 — Validating JSON Data
+Two failure paths tested:
+1. Unreachable host (`https://invalid.example.invalid/posts`) → exit code 1, no `bad.json` created.
+2. Valid JSON but wrong shape (`wrong.json` = `{"not": "a list"}`) → `ValueError: JSON must be a list of objects`, exit code 1, no `bad.json` created.
