@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+posts.json
+local.json
+local2.json
+bad.json
